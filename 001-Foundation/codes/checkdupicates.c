@@ -11,9 +11,23 @@ int main(){
     }
     printf("The duplicate elements are: ");
     for(int i=0;i<n;i++){
+        int seen = 0;
+        for (int k =0 ; k<i; k++){
+            if (arr[k]==arr[i]){
+
+                seen = 1;
+                break;
+            }
+        }
+
+        if (seen==1){
+            continue;
+        }
+
         for(int j = i+1; j<n; j++){
             if (arr[i]==arr[j]){
                 printf("%d ",arr[i]);
+                break;
             }
         }
     }
