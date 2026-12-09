@@ -10,7 +10,7 @@ int main(){
         n = n/2;
         count++;
     }
-    printf("n can be halved %d times to reach 1\n", count);
 
+    printf("n can be halved %d times to reach 1\n", count);
     return 0;
 }
