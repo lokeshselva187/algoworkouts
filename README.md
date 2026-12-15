@@ -8,7 +8,7 @@
 | 4 | ✅ | Fri 11 Dec | Strings and the two-pointer technique | 1) Is a word a palindrome?<br>2) Pair in a sorted list that sums to a target.<br>3) Remove duplicates from a sorted list | `day04-strings-two-pointers` |
 | 5 | ✅ | Sat 12 Dec | Singly linked list: nodes, insert, delete, search | 1) Build a Node and LinkedList class.<br>2) Add append, prepend, delete(value).<br>3) Print the list as 1 -> 2 -> 3 | `day05-linked-list` |
 | 6 | ✅ | Sun 13 Dec | Linked list problems: reverse, middle node, cycle detection; doubly linked list | 1) Reverse a linked list.<br>2) Find the middle with slow/fast pointers.<br>3) Detect a cycle | `day06-linked-list-problems` |
-| 7 | ⬜ | Mon 14 Dec | Stacks: push, pop, peek; recap of days 1–6 | 1) Stack class using a list.<br>2) Check balanced brackets ({[]}).<br>3) Recap: redo one earlier exercise from memory | `day07-stacks` |
+| 7 | ✅ | Mon 14 Dec | Stacks: push, pop, peek; recap of days 1–6 | 1) Stack class using a list.<br>2) Check balanced brackets ({[]}).<br>3) Recap: redo one earlier exercise from memory | `day07-stacks` |
 | 8 | ⬜ | Tue 15 Dec | Queues and deques: FIFO, circular queue | 1) Queue class with collections.deque.<br>2) Simulate a ticket line.<br>3) Build a queue from two stacks | `day08-queues` |
 | 9 | ⬜ | Wed 16 Dec | Hash tables: hashing, collisions, dictionaries and sets | 1) Count word frequency in a sentence.<br>2) Two-sum in O(n) with a dict.<br>3) First non-repeating character | `day09-hash-tables` |
 | 10 | ⬜ | Thu 17 Dec | Recursion: base case, call stack | 1) Factorial.<br>2) Sum of digits.<br>3) Print all subsets of [1, 2, 3] | `day10-recursion` |
