@@ -9,11 +9,11 @@
 | 5 | ✅ | Sat 12 Dec | Singly linked list: nodes, insert, delete, search | 1) Build a Node and LinkedList class.<br>2) Add append, prepend, delete(value).<br>3) Print the list as 1 -> 2 -> 3 | `day05-linked-list` |
 | 6 | ✅ | Sun 13 Dec | Linked list problems: reverse, middle node, cycle detection; doubly linked list | 1) Reverse a linked list.<br>2) Find the middle with slow/fast pointers.<br>3) Detect a cycle | `day06-linked-list-problems` |
 | 7 | ✅ | Mon 14 Dec | Stacks: push, pop, peek; recap of days 1–6 | 1) Stack class using a list.<br>2) Check balanced brackets ({[]}).<br>3) Recap: redo one earlier exercise from memory | `day07-stacks` |
-| 8 | ⬜ | Tue 15 Dec | Queues and deques: FIFO, circular queue | 1) Queue class with collections.deque.<br>2) Simulate a ticket line.<br>3) Build a queue from two stacks | `day08-queues` |
-| 9 | ⬜ | Wed 16 Dec | Hash tables: hashing, collisions, dictionaries and sets | 1) Count word frequency in a sentence.<br>2) Two-sum in O(n) with a dict.<br>3) First non-repeating character | `day09-hash-tables` |
-| 10 | ⬜ | Thu 17 Dec | Recursion: base case, call stack | 1) Factorial.<br>2) Sum of digits.<br>3) Print all subsets of [1, 2, 3] | `day10-recursion` |
-| 11 | ⬜ | Fri 18 Dec | Linear search and binary search | 1) Linear search.<br>2) Binary search, loop version.<br>3) Binary search, recursive version; compare step counts on 1,000,000 items | `day11-searching` |
-| 12 | ⬜ | Sat 19 Dec | Bubble, selection and insertion sort | 1) Write all three sorts.<br>2) Count swaps for each on the same list.<br>3) Note which is best on an almost-sorted list and why | `day12-simple-sorts` |
+| 8 | ✅ | Tue 15 Dec | Queues and deques: FIFO, circular queue | 1) Queue class with collections.deque.<br>2) Simulate a ticket line.<br>3) Build a queue from two stacks | `day08-queues` |
+| 9 | ✅ | Wed 16 Dec | Hash tables: hashing, collisions, dictionaries and sets | 1) Count word frequency in a sentence.<br>2) Two-sum in O(n) with a dict.<br>3) First non-repeating character | `day09-hash-tables` |
+| 10 | ✅ | Thu 17 Dec | Recursion: base case, call stack | 1) Factorial.<br>2) Sum of digits.<br>3) Print all subsets of [1, 2, 3] | `day10-recursion` |
+| 11 | ✅ | Fri 18 Dec | Linear search and binary search | 1) Linear search.<br>2) Binary search, loop version.<br>3) Binary search, recursive version; compare step counts on 1,000,000 items | `day11-searching` |
+| 12 | ✅ | Sat 19 Dec | Bubble, selection and insertion sort | 1) Write all three sorts.<br>2) Count swaps for each on the same list.<br>3) Note which is best on an almost-sorted list and why | `day12-simple-sorts` |
 | 13 | ⬜ | Sun 20 Dec | Merge sort and quick sort | 1) Merge two sorted lists.<br>2) Merge sort.<br>3) Quick sort; time all five sorts on 5,000 random numbers | `day13-merge-quick-sort` |
 | 14 | ⬜ | Mon 21 Dec | Trees and binary search trees: insert, search; recap of days 8–13 | 1) BST class with insert and contains.<br>2) Find min and max.<br>3) Recap: explain one sort in notes.md without looking | `day14-bst` |
 | 15 | ⬜ | Tue 22 Dec | Tree traversals: in-order, pre-order, post-order, level-order (BFS) | 1) All three depth-first orders.<br>2) Level-order with a queue.<br>3) Height of a tree | `day15-tree-traversals` |
